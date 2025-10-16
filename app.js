@@ -23,7 +23,11 @@ app.use("/users", userRouter);
 app.use("/tasks",TaskRouter);
 
 app.get("/", (req, res) => {
-  res.send("Nice working 🎆🎇");
+  res.json({
+    Name:"Fatima✨",
+    Friend_name:"Fiza🎊",
+    Descrition:"Weare Best Friends Forever Inshallah💞"
+  }
 });
 
 
