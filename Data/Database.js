@@ -2,7 +2,7 @@ import mongoose from "mongoose";
 
 const ConnectDB = async () => {
     try {
-        const uri = `mongodb+srv://Fatima_db_user:XZQGFDaspr2aqYSV@mycluster.2uoj8mw.mongodb.net/`
+        const uri = `mongodb+srv://ItsmyTodoApp:iIxc6VAE@todocluster.fhparg.mongodb.net/`
         
         console.log("Connecting to database...");
         
